@@ -7,7 +7,7 @@
   <a href="https://github.com/yaznx-shira">
     <img src="https://img.shields.io/badge/GitHub-yaznx--shira-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
-  <a href="mailto:emailkamu@example.com">
+  <a href="mailto:yazdgns@gmail.com">
     <img src="https://img.shields.io/badge/Email-Hubungi%20saya-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -56,7 +56,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 
 - **GitHub:** [@yaznx-shira](https://github.com/yaznx-shira)
-- **Email:** [yazdgns@gmail.com](mailto:emailkamu@example.com)
+- **Email:** [yazdgns@gmail.com](mailto:yazdgns@gmail.com)
 
 <div align="center">
   <sub>Terima kasih sudah mampir — jangan ragu untuk melihat proyek-proyek saya! ✨</sub>
