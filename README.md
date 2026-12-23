@@ -17,8 +17,8 @@
 Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, dan teknologi yang memecahkan masalah nyata.
 
 - 🔭 Saat ini sedang mengerjakan: **[Vibe coding]**
-- 🌱 Sedang mempelajari: **[Coding dan Network engginer]**
-- 💬 Tertarik berdiskusi tentang: **[Topik yang kamu kuasai atau sukai]**
+- 🌱 Sedang mempelajari: **[Coding dan Network engineer]**
+- 💬 Tertarik berdiskusi tentang: **[Dunia digital per oprekan hardware and sofware]**
 - 📍 Berbasis di: **[Kota, Negara]**
 
 ## Keahlian & Teknologi
