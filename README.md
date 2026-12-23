@@ -16,9 +16,9 @@
 
 Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, serta pengoperasian dan pemecahan masalah pada perangkat keras dan perangkat lunak.
 
-- 🔭 Saat ini sedang mengerjakan: **[Vibe coding]**
-- 🌱 Sedang mempelajari: **Coding dan Network engineer**
-- 💬 Tertarik berdiskusi tentang: **Pengubahan, perbaikan, dan pengoptimalan hardware serta software**
+- 🔭 Saat ini sedang mengerjakan: **[Coding web]**
+- 🌱 Sedang mempelajari: **[Coding dan Network engineer]**
+- 💬 Tertarik berdiskusi tentang: **[Pengubahan, perbaikan, dan pengoptimalan hardware serta software]**
 - 📍 Berbasis di: **[Kota, Negara]**
 
 ## Keahlian & Teknologi
@@ -26,7 +26,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 - Perakitan, upgrade, diagnosis, dan perawatan perangkat keras
 - Instalasi, konfigurasi, troubleshooting, dan pemeliharaan software
 - Jaringan dasar, instalasi perangkat jaringan, dan pemecahan masalah konektivitas
-- Pengembangan web dengan HTML, CSS, dan JavaScript
+- Pengembangan web dengan HTML, CSS
 
 <div>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
