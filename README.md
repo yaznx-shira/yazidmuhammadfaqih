@@ -19,7 +19,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 - 🔭 Saat ini sedang mengerjakan: **[Coding web]**
 - 🌱 Sedang mempelajari: **[Coding dan Network engineer]**
 - 💬 Tertarik berdiskusi tentang: **[Pengubahan, perbaikan, dan pengoptimalan hardware serta software]**
-- 📍 Berbasis di: **[Kota, Negara]**
+- 📍 Berbasis di: **[indonesia]**
 
 ## Keahlian & Teknologi
 
