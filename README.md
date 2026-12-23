@@ -16,7 +16,7 @@
 
 Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, dan teknologi yang memecahkan masalah nyata.
 
-- 🔭 Saat ini sedang mengerjakan: **[Nama proyek atau fokus saat ini]**
+- 🔭 Saat ini sedang mengerjakan: **[Vibe coding]**
 - 🌱 Sedang mempelajari: **[Coding dan Network engginer]**
 - 💬 Tertarik berdiskusi tentang: **[Topik yang kamu kuasai atau sukai]**
 - 📍 Berbasis di: **[Kota, Negara]**
@@ -56,9 +56,10 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 
 - **GitHub:** [@yaznx-shira](https://github.com/yaznx-shira)
-- **instagram:** [Tambahkan profil LinkedIn](LINK_LINKEDIN)
+- **instagram:** [yazdgnps._][https://www.instagram.com/yazdgnsp._?jplx=ZW0wMTBhZmtzY2Ux]
 - **Email:** [yazdgns@gmail.com](mailto:emailkamu@example.com)
 
 <div align="center">
   <sub>Terima kasih sudah mampir — jangan ragu untuk melihat proyek-proyek saya! ✨</sub>
 </div>
+
