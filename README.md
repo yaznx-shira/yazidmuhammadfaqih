@@ -1,7 +1,8 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=230&section=header&text=Yazid%20Muhammad%20Faqih&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Creative%20Problem%20Solver&descAlignY=57&descSize=16" alt="Portfolio banner" />
 
-  <h3>Halo! Selamat datang di profil GitHub saya 👋</h3>
+  <h3>Hello! Welcome to my GitHub profile
+    👋</h3>
   <p>Membangun hal-hal digital yang bermanfaat, satu proyek dalam satu waktu.</p>
 
   <a href="https://github.com/yaznx-shira">
