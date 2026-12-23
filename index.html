@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b18" />
+    <title>Arcade Mini — Pacman & Snake</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>" />
+    <link rel="stylesheet" href="styles.css?v=2" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">Y</span>
+          <div>
+            <p class="eyebrow">ARCADE MINI</p>
+            <h1>Pilih Permainan</h1>
+          </div>
+        </div>
+        <button class="sound-button" id="soundButton" type="button" aria-label="Matikan suara">
+          <span id="soundIcon">♪</span>
+        </button>
+      </header>
+
+      <nav class="game-tabs" aria-label="Pilih permainan">
+        <button class="game-tab active" type="button" data-game="pacman">
+          <span class="pacman-icon" aria-hidden="true"></span>
+          <span>
+            <strong>Pacman</strong>
+            <small>Kumpulkan semua titik</small>
+          </span>
+        </button>
+        <button class="game-tab" type="button" data-game="snake">
+          <span class="snake-icon" aria-hidden="true">S</span>
+          <span>
+            <strong>Snake</strong>
+            <small>Makan dan bertambah panjang</small>
+          </span>
+        </button>
+      </nav>
+
+      <section class="game-panel active" id="pacmanPanel" aria-label="Permainan Pacman">
+        <div class="game-header">
+          <div class="score-card">
+            <small>SKOR</small>
+            <strong id="pacmanScore">0</strong>
+          </div>
+          <div class="lives" id="pacmanLives" aria-label="Nyawa">
+            <span>●</span><span>●</span><span>●</span>
+          </div>
+          <button class="restart-button" id="pacmanRestart" type="button">↻ Mulai Lagi</button>
+        </div>
+        <div class="canvas-wrap pacman-wrap">
+          <canvas id="pacmanCanvas" width="420" height="420"></canvas>
+          <div class="game-overlay" id="pacmanOverlay">
+            <div class="overlay-card">
+              <strong id="pacmanOverlayTitle">SIAP?</strong>
+              <button type="button" id="pacmanStart">Mulai</button>
+            </div>
+          </div>
+        </div>
+        <div class="controls" aria-label="Kontrol Pacman">
+          <button type="button" data-pacman-dir="up" aria-label="Atas">▲</button>
+          <button type="button" data-pacman-dir="left" aria-label="Kiri">◀</button>
+          <button type="button" data-pacman-dir="down" aria-label="Bawah">▼</button>
+          <button type="button" data-pacman-dir="right" aria-label="Kanan">▶</button>
+        </div>
+      </section>
+
+      <section class="game-panel" id="snakePanel" aria-label="Permainan Snake">
+        <div class="game-header">
+          <div class="score-card">
+            <small>SKOR</small>
+            <strong id="snakeScore">0</strong>
+          </div>
+          <div class="snake-best">BEST <strong id="snakeBest">0</strong></div>
+          <button class="restart-button" id="snakeRestart" type="button">↻ Mulai Lagi</button>
+        </div>
+        <div class="canvas-wrap snake-wrap">
+          <canvas id="snakeCanvas" width="420" height="420"></canvas>
+          <div class="game-overlay" id="snakeOverlay">
+            <div class="overlay-card">
+              <strong id="snakeOverlayTitle">SIAP?</strong>
+              <button type="button" id="snakeStart">Mulai</button>
+            </div>
+          </div>
+        </div>
+        <div class="controls" aria-label="Kontrol Snake">
+          <button type="button" data-snake-dir="up" aria-label="Atas">▲</button>
+          <button type="button" data-snake-dir="left" aria-label="Kiri">◀</button>
+          <button type="button" data-snake-dir="down" aria-label="Bawah">▼</button>
+          <button type="button" data-snake-dir="right" aria-label="Kanan">▶</button>
+        </div>
+      </section>
+    </main>
+    <script src="script.js?v=2"></script>
+  </body>
+</html>

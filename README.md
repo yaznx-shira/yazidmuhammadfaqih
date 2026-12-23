@@ -40,7 +40,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 
 ## Proyek Pilihan
 
-> Ganti contoh di bawah dengan proyek terbaikmu. Sertakan tautan demo dan repository.
+Mini game **[Arcade Mini — Pacman & Snake](https://yaznx-shira.github.io/yazidmuhammadfaqih/)** — permainan Pacman dan Snake yang responsif dan dapat dimainkan dari desktop maupun mobile.
 
 | Proyek | Tentang | Teknologi |
 | --- | --- | --- |
