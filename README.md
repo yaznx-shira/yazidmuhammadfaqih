@@ -45,9 +45,9 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 
 | Proyek | Tentang | Teknologi |
 | --- | --- | --- |
-| **[pending](LINK_DEMO_ATAU_REPO)** | Deskripsi singkat masalah yang diselesaikan dan dampaknya. | `Tech 1` · `Tech 2` |
-| **[pending](LINK_DEMO_ATAU_REPO)** | Jelaskan fitur unggulan atau hal yang kamu pelajari. | `Tech 1` · `Tech 2` |
-| **[pending](LINK_DEMO_ATAU_REPO)** | Tunjukkan kontribusi atau hasil yang bisa diukur. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | sabar yaww. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | sabar yaww. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | sabar yaww. | `Tech 1` · `Tech 2` |
 
 ## Statistik GitHub
 
