@@ -14,18 +14,24 @@
 
 ## Tentang Saya
 
-Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, dan teknologi yang memecahkan masalah nyata.
+Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, serta pengoperasian dan pemecahan masalah pada perangkat keras dan perangkat lunak.
 
 - 🔭 Saat ini sedang mengerjakan: **[Vibe coding]**
-- 🌱 Sedang mempelajari: **[Coding dan Network engineer]**
-- 💬 Tertarik berdiskusi tentang: **[Dunia digital per oprekan hardware and sofware]**
+- 🌱 Sedang mempelajari: **Coding dan Network engineer**
+- 💬 Tertarik berdiskusi tentang: **Pengubahan, perbaikan, dan pengoptimalan hardware serta software**
 - 📍 Berbasis di: **[Kota, Negara]**
 
 ## Keahlian & Teknologi
 
-> Sesuaikan daftar ini dengan teknologi yang benar-benar kamu gunakan.
+- Perakitan, upgrade, diagnosis, dan perawatan perangkat keras
+- Instalasi, konfigurasi, troubleshooting, dan pemeliharaan software
+- Jaringan dasar, instalasi perangkat jaringan, dan pemecahan masalah konektivitas
+- Pengembangan web dengan HTML, CSS, dan JavaScript
 
 <div>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222222" alt="Linux" />
+  <img src="https://img.shields.io/badge/Networking-0F172A?style=flat-square&logo=cisco&logoColor=white" alt="Networking" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
@@ -48,7 +54,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=yaznx-shira&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" alt="Statistik GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaznx-shira&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Bahasa pemrograman teratas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaznx-shira&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="Bahasa pemrograman teratas" />
 </div>
 
 ## Mari Terhubung
@@ -61,4 +67,3 @@ Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 <div align="center">
   <sub>Terima kasih sudah mampir — jangan ragu untuk melihat proyek-proyek saya! ✨</sub>
 </div>
-
