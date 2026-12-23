@@ -13,7 +13,7 @@
   </a>
 </div>
 
-## Tentang Saya
+## About Me
 
 Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, serta pengoperasian dan pemecahan masalah pada perangkat keras dan perangkat lunak.
 
