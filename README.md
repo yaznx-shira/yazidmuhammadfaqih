@@ -22,7 +22,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 - 💬 Tertarik berdiskusi tentang: **[Pengubahan, perbaikan, dan pengoptimalan hardware serta software]**
 - 📍 Berbasis di: **[indonesia]**
 
-## Keahlian & Teknologi
+## Expertise & Technology
 
 - Perakitan, upgrade, diagnosis, dan perawatan perangkat keras
 - Instalasi, konfigurasi, troubleshooting, dan pemeliharaan software
@@ -39,15 +39,15 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </div>
 
-## Proyek Pilihan
+## Featured Projects
 
 > Ganti contoh di bawah dengan proyek terbaikmu. Sertakan tautan demo dan repository.
 
 | Proyek | Tentang | Teknologi |
 | --- | --- | --- |
-| **[Nama Proyek 1](LINK_DEMO_ATAU_REPO)** | Deskripsi singkat masalah yang diselesaikan dan dampaknya. | `Tech 1` · `Tech 2` |
-| **[Nama Proyek 2](LINK_DEMO_ATAU_REPO)** | Jelaskan fitur unggulan atau hal yang kamu pelajari. | `Tech 1` · `Tech 2` |
-| **[Nama Proyek 3](LINK_DEMO_ATAU_REPO)** | Tunjukkan kontribusi atau hasil yang bisa diukur. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | Deskripsi singkat masalah yang diselesaikan dan dampaknya. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | Jelaskan fitur unggulan atau hal yang kamu pelajari. | `Tech 1` · `Tech 2` |
+| **[pending](LINK_DEMO_ATAU_REPO)** | Tunjukkan kontribusi atau hasil yang bisa diukur. | `Tech 1` · `Tech 2` |
 
 ## Statistik GitHub
 
@@ -56,7 +56,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaznx-shira&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Bahasa pemrograman teratas" />
 </div>
 
-## Mari Terhubung
+## Let's Connect
 
 Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 
