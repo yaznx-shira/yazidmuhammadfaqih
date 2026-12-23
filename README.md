@@ -61,6 +61,7 @@ Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 
 - **GitHub:** [@yaznx-shira](https://github.com/yaznx-shira)
 - **Email:** [yazdgns@gmail.com](mailto:yazdgns@gmail.com)
+- **Instagram:** [@yazdgnsp._](https://instagram.com/yazdgnsp._)
 
 <div align="center">
   <sub>Terima kasih sudah mampir — jangan ragu untuk melihat proyek-proyek saya! ✨</sub>
