@@ -56,8 +56,8 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 Terbuka untuk kolaborasi, ide menarik, dan kesempatan baru.
 
 - **GitHub:** [@yaznx-shira](https://github.com/yaznx-shira)
-- **LinkedIn:** [Tambahkan profil LinkedIn](LINK_LINKEDIN)
-- **Email:** [emailkamu@example.com](mailto:emailkamu@example.com)
+- **instagram:** [Tambahkan profil LinkedIn](LINK_LINKEDIN)
+- **Email:** [yazdgns@gmail.com](mailto:emailkamu@example.com)
 
 <div align="center">
   <sub>Terima kasih sudah mampir — jangan ragu untuk melihat proyek-proyek saya! ✨</sub>
