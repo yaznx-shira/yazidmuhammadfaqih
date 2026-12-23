@@ -17,7 +17,7 @@
 Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperimen, dan mengubah ide menjadi produk digital. Saya tertarik pada pengembangan web, desain yang intuitif, dan teknologi yang memecahkan masalah nyata.
 
 - 🔭 Saat ini sedang mengerjakan: **[Nama proyek atau fokus saat ini]**
-- 🌱 Sedang mempelajari: **[Teknologi atau topik yang sedang dipelajari]**
+- 🌱 Sedang mempelajari: **[Coding dan Network engginer]**
 - 💬 Tertarik berdiskusi tentang: **[Topik yang kamu kuasai atau sukai]**
 - 📍 Berbasis di: **[Kota, Negara]**
 
