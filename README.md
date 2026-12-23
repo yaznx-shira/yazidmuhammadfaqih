@@ -54,7 +54,7 @@ Saya **Yazid Muhammad Faqih**, seorang developer yang senang belajar, bereksperi
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=yaznx-shira&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" alt="Statistik GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaznx-shira&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="Bahasa pemrograman teratas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaznx-shira&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Bahasa pemrograman teratas" />
 </div>
 
 ## Mari Terhubung
